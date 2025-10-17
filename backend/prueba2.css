@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.contenedor-productos {
+    display: flex;
+    gap: 20px;
+}
+
+.producto {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#carrito {
+    margin-top: 40px;
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#lista-carrito {
+    list-style: none;
+    padding: 0;
+}
+
+#lista-carrito li {
+    margin-bottom: 10px;
+}

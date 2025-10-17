@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="prueba2.css">
+</head>
+<body>
+
+    <header>
+        <h1>Tienda en Línea</h1>
+        <div id="icono-carrito">
+            <img src="carrito.png" alt="Carrito de compras">
+        </div>
+    </header>
+
+    <div class="contenedor-productos">
+        <div class="producto">
+            <h3>Producto 1</h3>
+            <p>Precio: $10.00</p>
+            <button class="btn-agregar" data-nombre="Producto 1" data-precio="10">Agregar al Carrito</button>
+        </div>
+
+        <div class="producto">
+            <h3>Producto 2</h3>
+            <p>Precio: $15.00</p>
+            <button class="btn-agregar" data-nombre="Producto 2" data-precio="15">Agregar al Carrito</button>
+        </div>
+    </div>
+
+    <div id="carrito">
+        <h2>Carrito de Compras</h2>
+        <ul id="lista-carrito">
+            <!-- Los productos se agregarán aquí con JavaScript -->
+        </ul>
+        <p>Total: $<span id="total">0.00</span></p>
+        <button id="vaciar-carrito">Vaciar Carrito</button>
+    </div>
+
+    <script src="prueba3.js"></script>
+</body>
+</html>
